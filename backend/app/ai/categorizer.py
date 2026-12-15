@@ -14,6 +14,7 @@ from app.constants.categories import TRANSACTION_CATEGORIES as CATEGORIES
 MERCHANT_RULES: dict[str, str] = {
     "ZOMATO": "Food",
     "SWIGGY": "Food",
+    "KIRANA STORE": "Food",
     "UBER": "Travel",
     "OLA": "Travel",
     "IRCTC": "Travel",
