@@ -25,3 +25,10 @@ def test_user_merchant_rule_applies_to_partial_match():
     user_rules = {normalize_merchant_key("BIG BASKET"): "Food"}
 
     assert service.categorize("UPI/DR/BIG BASKET GROCERY", user_rules=user_rules) == "Food"
+
+
+def test_kirana_store_paid_by_upi_is_food():
+    service = CategorizationService()
+
+    assert service.categorize("UPI/KIRANA STORE 320") == "Food"
+    assert service.categorize("UPI/JOHN DOE 100") == "Transfer"
